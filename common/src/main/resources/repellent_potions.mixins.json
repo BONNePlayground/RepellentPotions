@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "package": "lv.id.bonne.repellentpotions.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "client": [
+  ],
+  "mixins": [
+    "CreeperMixin",
+    "DrownedMixin",
+    "EnderManMixin",
+    "PhantomMixin",
+    "SkeletonMixin",
+    "SpiderMixin",
+    "VexMixin",
+    "ZombieMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,38 @@
+modLoader = "javafml"
+loaderVersion = "[2,)"
+issueTrackerURL = "https://github.com/BONNePlayground/RepellingPotions/issues"
+license = "GNU GPL 3.0"
+
+[[mods]]
+modId = "repelling_potions"
+version = "${version}"
+displayName = "RepellentPotions"
+authors = "BONNe1704"
+description = '''
+    Mod that adds new potions that repells mobs from player.
+'''
+logoFile = "assets/repellent_potions/icon.png"
+
+[[dependencies.repelling_potions]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.repellent_potions]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.repellent_potions]]
+modId = "architectury"
+type = "required"
+versionRange = "[13.0.8,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[mixins]]
+config = "repellent_potions.mixins.json"
