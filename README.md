@@ -17,16 +17,16 @@ Just peaceful adventuring, your way. 🌙
 
 Eight potions, each crafted to repel a specific nuisance:
 
-| **Potion**         | **Effect** |
-|:-------------------|:--------|
+| **Potion**         | **Effect**                                                      |
+|:-------------------|:----------------------------------------------------------------|
 | Creeper Repellent  | Keeps Creepers at a safe distance - your builds will thank you. |
-| Drowned Repellent  | Finally, you can fish in peace without trident ambushes. |
-| Enderman Repellent | Stare all you want - they won’t even blink. |
-| Phantom Repellent  | Because sleeping is *optional*, not mandatory. |
-| Skeleton Repellent | No more arrow volleys from the shadows. |
-| Spider Repellent   | Web-free living at last. |
-| Vex Repellent      | Turns those ghostly annoyances into distant memories. |
-| Zombie Repellent   | For when you’ve had enough of the undead moaning at your door. |
+| Drowned Repellent  | Finally, you can fish in peace without trident ambushes.        |
+| Enderman Repellent | Stare all you want - they won’t even blink.                     |
+| Phantom Repellent  | Because sleeping is *optional*, not mandatory.                  |
+| Skeleton Repellent | No more arrow volleys from the shadows.                         |
+| Spider Repellent   | Web-free living at last.                                        |
+| Vex Repellent      | Turns those ghostly annoyances into distant memories.           |
+| Zombie Repellent   | For when you’ve had enough of the undead moaning at your door.  |
 
 ---
 
@@ -36,16 +36,17 @@ Eight potions, each crafted to repel a specific nuisance:
 Each repelling potion is brewed by infusing a **Potion of Repellent** with its respective mob drop.  
 Think of it as capturing the mob’s essence — and turning it *against them*.
 
-| **Ingredient** | **Result** |
-|:------------|:--------|
-| Gunpowder + Repellent Potion |  _Creeper Repellent Potion_ |
-| Rotten Flesh + Repellent Potion |  _Zombie Repellent Potion_ |
-| Bone + Repellent Potion |  _Skeleton Repellent Potion_ |
-| Spider Eye + Repellent Potion |  _Spider Repellent Potion_ |
-| Phantom Membrane + Repellent Potion |  _Phantom Repellent Potion_ |
-| Ender Pearl + Repellent Potion |  _Enderman Repellent Potion_ |
-| Prismarine Shard + Repellent Potion |  _Drowned Repellent Potion_ |
-| Emeral + Repellent Potion |  _Vex Repellent Potion_ |
+| **Ingredient**                      | **Result**                  |
+|:------------------------------------|:----------------------------|
+| Honey Comb + Water Bottle           | _Repellent Potion_          |
+| String + Repellent Potion           | _Creeper Repellent Potion_  |
+| Rotten Flesh + Repellent Potion     | _Zombie Repellent Potion_   |
+| Bone + Repellent Potion             | _Skeleton Repellent Potion_ |
+| Spider Eye + Repellent Potion       | _Spider Repellent Potion_   |
+| Phantom Membrane + Repellent Potion | _Phantom Repellent Potion_  |
+| Ender Pearl + Repellent Potion      | _Enderman Repellent Potion_ |
+| Prismarine Shard + Repellent Potion | _Drowned Repellent Potion_  |
+| Emerald + Repellent Potion          | _Vex Repellent Potion_      |
 
 ---
 
