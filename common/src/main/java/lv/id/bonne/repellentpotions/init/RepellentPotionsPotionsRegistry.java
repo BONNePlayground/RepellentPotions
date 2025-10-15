@@ -14,7 +14,7 @@ public class RepellentPotionsPotionsRegistry
     public static final DeferredRegister<Potion> REGISTRY =
         DeferredRegister.create(RepellentPotions.MOD_ID, Registries.POTION);
 
-    public static final RegistrySupplier<Potion> REPELLING = REGISTRY.register("repelling", Potion::new);
+    public static final RegistrySupplier<Potion> REPELLING = REGISTRY.register("repellent", Potion::new);
 
     static
     {

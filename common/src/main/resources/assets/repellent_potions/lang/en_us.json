@@ -1,4 +1,6 @@
 {
+  "category.repellent_potions.name": "Repellent Potions",
+
   "effect.repellent_potions.creeper_repellent": "Creeper Repellent Effect",
   "effect.repellent_potions.drowned_repellent": "Drowned Repellent Effect",
   "effect.repellent_potions.enderman_repellent": "Enderman Repellent Effect",
