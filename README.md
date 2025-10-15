@@ -33,20 +33,20 @@ Eight potions, each crafted to repel a specific nuisance:
 
 ## 🍳 Brewing Recipes
 
-Each repelling potion is brewed by infusing a **Potion of Repellent** with its respective mob drop.  
+Each repelling potion is brewed by infusing a **Potion of Repellent** with its respective mob drop (where possible).  
 Think of it as capturing the mob’s essence — and turning it *against them*.
 
 | **Ingredient**                      | **Result**                  |
 |:------------------------------------|:----------------------------|
 | Honey Comb + Water Bottle           | _Repellent Potion_          |
 | String + Repellent Potion           | _Creeper Repellent Potion_  |
-| Rotten Flesh + Repellent Potion     | _Zombie Repellent Potion_   |
+| Prismarine Shard + Repellent Potion | _Drowned Repellent Potion_  |
+| Ender Pearl + Repellent Potion      | _Enderman Repellent Potion_ |
+| Phantom Membrane + Repellent Potion | _Phantom Repellent Potion_  |
 | Bone + Repellent Potion             | _Skeleton Repellent Potion_ |
 | Spider Eye + Repellent Potion       | _Spider Repellent Potion_   |
-| Phantom Membrane + Repellent Potion | _Phantom Repellent Potion_  |
-| Ender Pearl + Repellent Potion      | _Enderman Repellent Potion_ |
-| Prismarine Shard + Repellent Potion | _Drowned Repellent Potion_  |
 | Emerald + Repellent Potion          | _Vex Repellent Potion_      |
+| Rotten Flesh + Repellent Potion     | _Zombie Repellent Potion_   |
 
 ---
 
