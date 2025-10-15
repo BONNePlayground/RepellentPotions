@@ -29,7 +29,7 @@ public final class RepellentPotionsNeoForge
     }
 
 
-    @EventBusSubscriber(modid = RepellentPotions.MOD_ID, bus = EventBusSubscriber.Bus.MOD)
+    @EventBusSubscriber(modid = RepellentPotions.MOD_ID)
     public static final class RepellentPotionsNeoForgeEvents
     {
         @SubscribeEvent
