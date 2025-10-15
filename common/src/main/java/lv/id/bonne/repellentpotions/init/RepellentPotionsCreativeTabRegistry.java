@@ -26,7 +26,11 @@ public class RepellentPotionsCreativeTabRegistry
     public static void register()
     {
         REGISTRY.register();
+    }
 
+
+    public static void registerItems()
+    {
         List.of(Items.TIPPED_ARROW, Items.POTION, Items.SPLASH_POTION, Items.LINGERING_POTION).forEach(item ->
         {
             // Register repellent base potion
