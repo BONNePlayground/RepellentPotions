@@ -20,12 +20,12 @@ public class RepellentPotionsPotionsRegistry
     {
         RepellentPotionsEffectsRegistry.EFFECT_MAP.forEach((entity, effect) ->
         {
-            REGISTRY.register(entity + "_repelling",
+            REGISTRY.register(entity + "_repellent",
                 () -> new Potion(new MobEffectInstance(effect.get(), 3600, 0)));
-            REGISTRY.register("long_" + entity + "_repelling",
-                () -> new Potion(entity + "_repelling", new MobEffectInstance(effect.get(), 9600, 0)));
-            REGISTRY.register("extended_" + entity + "_repelling",
-                () -> new Potion(entity + "_repelling", new MobEffectInstance(effect.get(), 24000, 0)));
+            REGISTRY.register("long_" + entity + "_repellent",
+                () -> new Potion(entity + "_repellent", new MobEffectInstance(effect.get(), 9600, 0)));
+            REGISTRY.register("extended_" + entity + "_repellent",
+                () -> new Potion(entity + "_repellent", new MobEffectInstance(effect.get(), 24000, 0)));
         });
     }
 

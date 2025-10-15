@@ -3,12 +3,12 @@
   "id": "repellent_potions",
   "version": "${version}",
   "name": "RepellentPotions",
-  "description": "",
+  "description": "Mod that adds new potions that repels mobs from player.\n",
   "authors": [
-    ""
+    "BONNe1704"
   ],
   "contact": {
-    "homepage": ""
+    "homepage": "https://github.com/BONNePlayground/RepellentPotions"
   },
   "license": "GPL-3.0",
   "icon": "assets/repellent_potions/icon.png",
@@ -30,8 +30,5 @@
     "java": ">=21",
     "architectury": ">=13.0.8",
     "fabric-api": "*"
-  },
-  "suggests": {
-    "another-mod": "*"
   }
 }

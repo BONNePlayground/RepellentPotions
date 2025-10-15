@@ -3,7 +3,7 @@
 Ever wish you could just tell mobs to **go away** - without building a wall or lighting up every square inch of your world?
 
 Well, now you can.  
-Introducing **Repelling Potions**, a collection of powerful brews that keep those pesky mobs at bay!  
+Introducing **Repellent Potions**, a collection of powerful brews that keep those pesky mobs at bay!  
 Splash, drink, or linger near the potion’s aura, and nearby mobs will think twice before coming close.
 
 No more surprise Creepers.  
@@ -17,35 +17,35 @@ Just peaceful adventuring, your way. 🌙
 
 Eight potions, each crafted to repel a specific nuisance:
 
-| **Potion** | **Effect** |
-|:-------|:--------|
-| Creeper Repelling | Keeps Creepers at a safe distance - your builds will thank you. |
-| Drowned Repelling | Finally, you can fish in peace without trident ambushes. |
-| Enderman Repelling | Stare all you want - they won’t even blink. |
-| Phantom Repelling | Because sleeping is *optional*, not mandatory. |
-| Skeleton Repelling | No more arrow volleys from the shadows. |
-| Spider Repelling | Web-free living at last. |
-| Vex Repelling | Turns those ghostly annoyances into distant memories. |
-| Zombie Repelling | For when you’ve had enough of the undead moaning at your door. |
+| **Potion**         | **Effect** |
+|:-------------------|:--------|
+| Creeper Repellent  | Keeps Creepers at a safe distance - your builds will thank you. |
+| Drowned Repellent  | Finally, you can fish in peace without trident ambushes. |
+| Enderman Repellent | Stare all you want - they won’t even blink. |
+| Phantom Repellent  | Because sleeping is *optional*, not mandatory. |
+| Skeleton Repellent | No more arrow volleys from the shadows. |
+| Spider Repellent   | Web-free living at last. |
+| Vex Repellent      | Turns those ghostly annoyances into distant memories. |
+| Zombie Repellent   | For when you’ve had enough of the undead moaning at your door. |
 
 ---
 
 
 ## 🍳 Brewing Recipes
 
-Each repelling potion is brewed by infusing a **Potion of Repelling** with its respective mob drop.  
+Each repelling potion is brewed by infusing a **Potion of Repellent** with its respective mob drop.  
 Think of it as capturing the mob’s essence — and turning it *against them*.
 
 | **Ingredient** | **Result** |
 |:------------|:--------|
-| Gunpowder + Repelling Potion |  _Creeper Repelling Potion_ |
-| Rotten Flesh + Repelling Potion |  _Zombie Repelling Potion_ |
-| Bone + Repelling Potion |  _Skeleton Repelling Potion_ |
-| Spider Eye + Repelling Potion |  _Spider Repelling Potion_ |
-| Phantom Membrane + Repelling Potion |  _Phantom Repelling Potion_ |
-| Ender Pearl + Repelling Potion |  _Enderman Repelling Potion_ |
-| Prismarine Shard + Repelling Potion |  _Drowned Repelling Potion_ |
-| Emeral + Repelling Potion |  _Vex Repelling Potion_ |
+| Gunpowder + Repellent Potion |  _Creeper Repellent Potion_ |
+| Rotten Flesh + Repellent Potion |  _Zombie Repellent Potion_ |
+| Bone + Repellent Potion |  _Skeleton Repellent Potion_ |
+| Spider Eye + Repellent Potion |  _Spider Repellent Potion_ |
+| Phantom Membrane + Repellent Potion |  _Phantom Repellent Potion_ |
+| Ender Pearl + Repellent Potion |  _Enderman Repellent Potion_ |
+| Prismarine Shard + Repellent Potion |  _Drowned Repellent Potion_ |
+| Emeral + Repellent Potion |  _Vex Repellent Potion_ |
 
 ---
 

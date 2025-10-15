@@ -22,42 +22,42 @@ public class RepellentPotionsEffectsRegistry
         DeferredRegister.create(RepellentPotions.MOD_ID, Registries.MOB_EFFECT);
 
     private static final RegistrySupplier<MobEffect> CREEPER_REGISTRY_EFFECT = REGISTRY.register(
-        "creeper_repelling",
+        "creeper_repellent",
         () -> new EntityRepellingEffect(MobEffectCategory.NEUTRAL, 0x55FF55, EntityType.CREEPER)
     );
 
     private static final RegistrySupplier<MobEffect> DROWNED_REGISTRY_EFFECT = REGISTRY.register(
-        "drowned_repelling",
+        "drowned_repellent",
         () -> new EntityRepellingEffect(MobEffectCategory.NEUTRAL, 0x2A8EA0, EntityType.DROWNED)
     );
 
     private static final RegistrySupplier<MobEffect> ENDERMAN_REGISTRY_EFFECT = REGISTRY.register(
-        "enderman_repelling",
+        "enderman_repellent",
         () -> new EntityRepellingEffect(MobEffectCategory.NEUTRAL, 0x551A8B, EntityType.ENDERMAN)
     );
 
     private static final RegistrySupplier<MobEffect> PHANTOM_REGISTRY_EFFECT = REGISTRY.register(
-        "phantom_repelling",
+        "phantom_repellent",
         () -> new EntityRepellingEffect(MobEffectCategory.NEUTRAL, 0x6A76D8, EntityType.PHANTOM)
     );
 
     private static final RegistrySupplier<MobEffect> SKELETON_REGISTRY_EFFECT = REGISTRY.register(
-        "skeleton_repelling",
+        "skeleton_repellent",
         () -> new EntityRepellingEffect(MobEffectCategory.NEUTRAL, 0xCFCFCF, EntityType.SKELETON, EntityType.BOGGED, EntityType.STRAY, EntityType.WITHER_SKELETON)
     );
 
     private static final RegistrySupplier<MobEffect> SPIDER_REGISTRY_EFFECT = REGISTRY.register(
-        "spider_repelling",
+        "spider_repellent",
         () -> new EntityRepellingEffect(MobEffectCategory.NEUTRAL, 0x3B0A0A, EntityType.SPIDER, EntityType.CAVE_SPIDER)
     );
 
     private static final RegistrySupplier<MobEffect> VEX_REGISTRY_EFFECT = REGISTRY.register(
-        "vex_repelling",
+        "vex_repellent",
         () -> new EntityRepellingEffect(MobEffectCategory.NEUTRAL, 0x9EC3E7, EntityType.VEX)
     );
 
     private static final RegistrySupplier<MobEffect> ZOMBIE_REGISTRY_EFFECT = REGISTRY.register(
-        "zombie_repelling",
+        "zombie_repellent",
         () -> new EntityRepellingEffect(MobEffectCategory.NEUTRAL, 0x4C9A4C, EntityType.ZOMBIE, EntityType.HUSK, EntityType.ZOMBIE_VILLAGER)
     );
 
