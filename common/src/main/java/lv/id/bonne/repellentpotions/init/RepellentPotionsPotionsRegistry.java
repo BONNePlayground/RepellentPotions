@@ -16,14 +16,15 @@ public class RepellentPotionsPotionsRegistry
     public static final DeferredRegister<Potion> REGISTRY =
         DeferredRegister.create(RepellentPotions.MOD_ID, Registries.POTION);
 
-    public static final RegistrySupplier<Potion> REPELLING = REGISTRY.register("repellent", Potion::new);
+    public static final RegistrySupplier<Potion> REPELLING = REGISTRY.register("repellent",
+        () -> new Potion("repellent"));
 
     static
     {
         RepellentPotionsEffectsRegistry.EFFECT_MAP.forEach((entity, effect) ->
         {
             REGISTRY.register(entity + "_repellent",
-                () -> new Potion(new MobEffectInstance(effect.get(), 3600, 0)));
+                () -> new Potion(entity + "_repellent", new MobEffectInstance(effect.get(), 3600, 0)));
             REGISTRY.register("long_" + entity + "_repellent",
                 () -> new Potion(entity + "_repellent", new MobEffectInstance(effect.get(), 9600, 0)));
             REGISTRY.register("extended_" + entity + "_repellent",

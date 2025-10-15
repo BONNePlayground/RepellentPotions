@@ -71,13 +71,15 @@ public class MovementRepellingGoal<T extends LivingEntity> extends Goal
         this.pathNav = pathfinderMob.getNavigation();
         this.setFlags(EnumSet.of(Flag.MOVE));
         this.avoidEntityTargeting =
-            TargetingConditions.forCombat().range((double) distance).selector(secondaryPredicate.and(avoidPredicate));
+            TargetingConditions.forCombat().range(distance).
+                selector((livingEntity, serverLevel) ->
+                    avoidPredicate.test(livingEntity) && secondaryPredicate.test(livingEntity));
     }
 
 
     public boolean canUse()
     {
-        this.toAvoid = this.mob.level().getNearestEntity(this.mob.level().getEntitiesOfClass(this.avoidClass,
+        this.toAvoid = getServerLevel(this.mob).getNearestEntity(getServerLevel(this.mob).getEntitiesOfClass(this.avoidClass,
                 this.mob.getBoundingBox().inflate(this.maxDist, 3.0F, this.maxDist),
                 (livingEntity) -> true),
             this.avoidEntityTargeting,
@@ -94,7 +96,7 @@ public class MovementRepellingGoal<T extends LivingEntity> extends Goal
     {
         return this.toAvoid != null
             && this.toAvoid.isAlive()
-            && this.avoidEntityTargeting.test(this.mob, this.toAvoid)
+            && this.avoidEntityTargeting.test(getServerLevel(this.mob), this.mob, this.toAvoid)
             && this.mob.distanceToSqr(this.toAvoid) < (this.maxDist * this.maxDist);
     }
 

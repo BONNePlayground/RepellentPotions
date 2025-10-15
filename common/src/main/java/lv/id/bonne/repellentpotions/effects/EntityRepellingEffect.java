@@ -9,6 +9,7 @@ package lv.id.bonne.repellentpotions.effects;
 
 import java.util.Set;
 
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectCategory;
 import net.minecraft.world.entity.Entity;
@@ -33,12 +34,12 @@ public class EntityRepellingEffect extends MobEffect
 
 
     @Override
-    public boolean applyEffectTick(LivingEntity entity, int amplifier)
+    public boolean applyEffectTick(ServerLevel serverLevel, LivingEntity entity, int amplifier)
     {
-        entity.level().getEntities(entity,
+        serverLevel.getEntities(entity,
             entity.getBoundingBox().inflate(4),
                 this::matchesEntity).
-            forEach(target -> target.hurt(entity.level().damageSources().inWall(), 0.1f));
+            forEach(target -> target.hurt(serverLevel.damageSources().inWall(), 0.1f));
 
         return true;
     }

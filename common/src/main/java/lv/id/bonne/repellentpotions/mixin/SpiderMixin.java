@@ -34,7 +34,7 @@ public class SpiderMixin extends Mob
     private void injectCustomGoal(CallbackInfo ci)
     {
         Spider self = ((Spider) (Object) this);
-        this.goalSelector.addGoal(1,
+        this.goalSelector.addGoal(2,
             new AvoidRepellingGoal(self,
                 entity -> entity.hasEffect(RepellentPotionsEffectsRegistry.SPIDER_REPELLING_EFFECT.get())));
     }
