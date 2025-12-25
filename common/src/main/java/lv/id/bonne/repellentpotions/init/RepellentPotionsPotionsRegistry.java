@@ -6,7 +6,7 @@ import dev.architectury.registry.registries.RegistrySupplier;
 import lv.id.bonne.repellentpotions.RepellentPotions;
 import net.minecraft.core.Holder;
 import net.minecraft.core.registries.Registries;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.item.alchemy.Potion;
 
@@ -35,7 +35,7 @@ public class RepellentPotionsPotionsRegistry
 
     public static Holder<Potion> getPotion(String name)
     {
-        return REGISTRY.getRegistrar().getHolder(ResourceLocation.fromNamespaceAndPath(RepellentPotions.MOD_ID, name));
+        return REGISTRY.getRegistrar().getHolder(Identifier.fromNamespaceAndPath(RepellentPotions.MOD_ID, name));
     }
 
 

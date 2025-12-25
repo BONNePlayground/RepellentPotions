@@ -16,7 +16,7 @@ import lv.id.bonne.repellentpotions.entity.ai.AvoidRepellingGoal;
 import lv.id.bonne.repellentpotions.init.RepellentPotionsEffectsRegistry;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.Mob;
-import net.minecraft.world.entity.monster.Spider;
+import net.minecraft.world.entity.monster.spider.Spider;
 import net.minecraft.world.level.Level;
 
 
